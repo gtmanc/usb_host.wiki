@@ -11,3 +11,7 @@ https://www.itread01.com/articles/1476675079.html
 * 完成上述配置後，將.config複製到mediatek/config/$project/autoconfig/kconfig/目錄下並重命名為project      
         然後進行編譯kernel
 
+## Some excellent reference
+### GNU makefile
+This is a very good article so far I see: 
+https://blog.xuite.net/jack_sb/2312/16268132-Makefile 
